@@ -1,0 +1,195 @@
+.portfolio-page {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.loading,
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #e9ecef;
+  border-top: 5px solid #dc3545;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.error h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.error p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Template Styles */
+.template {
+  width: 100%;
+}
+
+.template1 {
+  /* Template 1 specific styles */
+}
+
+.template2 {
+  /* Template 2 specific styles */
+}
+
+/* Global template styles */
+.template .section {
+  padding: 80px 0;
+}
+
+.template .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.template .section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.template .section-subtitle {
+  font-size: 1.2rem;
+  text-align: center;
+  color: #666;
+  margin-bottom: 50px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.template .btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.template .btn-primary {
+  background: #dc3545;
+  color: white;
+}
+
+.template .btn-primary:hover {
+  background: #c82333;
+  transform: translateY(-2px);
+}
+
+.template .btn-secondary {
+  background: #ffc107;
+  color: #333;
+}
+
+.template .btn-secondary:hover {
+  background: #e0a800;
+  transform: translateY(-2px);
+}
+
+.template .btn-outline {
+  background: transparent;
+  border: 2px solid #dc3545;
+  color: #dc3545;
+}
+
+.template .btn-outline:hover {
+  background: #dc3545;
+  color: white;
+}
+
+/* Grid layouts */
+.template .grid {
+  display: grid;
+  gap: 30px;
+}
+
+.template .grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.template .grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.template .grid-4 {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+/* Card styles */
+.template .card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.template .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .template .section {
+    padding: 60px 0;
+  }
+  
+  .template .section-title {
+    font-size: 2rem;
+  }
+  
+  .template .container {
+    padding: 0 15px;
+  }
+  
+  .template .grid-2,
+  .template .grid-3,
+  .template .grid-4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .template .section {
+    padding: 40px 0;
+  }
+  
+  .template .section-title {
+    font-size: 1.8rem;
+  }
+  
+  .template .btn {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+}
