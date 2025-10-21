@@ -329,3 +329,4 @@ const mockPortfolios = [
 ];
 
 export default ProfessionalsList;
+

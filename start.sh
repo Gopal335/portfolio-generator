@@ -23,3 +23,4 @@ echo "Press Ctrl+C to stop both servers"
 
 # Start both servers concurrently
 npm run dev
+

@@ -94,3 +94,4 @@ The application includes comprehensive error handling and will work even if the 
 ---
 
 **Ready to create amazing portfolios! 🎨**
+

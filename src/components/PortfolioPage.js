@@ -266,3 +266,4 @@ const mockPortfolio = {
 };
 
 export default PortfolioPage;
+
